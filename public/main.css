@@ -1,0 +1,126 @@
+:root {
+	/* VRChat main panel colors */
+	--bg-color: #11161d;
+	--divider-color: #1e242e;
+
+	--text-primary: #f3f4f6;
+	--text-muted: #8e99a7;
+
+	/* Vertical Scrollbar styling */
+	--sb-thumb: #1c3e46;
+	--sb-track: #0d1116;
+
+	/* Teal Button styling */
+	--btn-bg: #12242a;
+	--btn-border: #183e45;
+	--btn-text: #1ec4e1;
+	--btn-bg-hover: #163239;
+	--btn-border-hover: #21545e;
+}
+
+* {
+	box-sizing: border-box;
+	padding: 0;
+	margin: 0;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	padding: 5vmin 6vmin;
+	font-family:
+		-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+		sans-serif;
+	color: var(--text-primary);
+	background-color: var(--bg-color);
+}
+
+/* Top Header Area resembling VRChat menu title sections */
+.menu-header {
+	padding-bottom: 3.5vmin;
+	margin-bottom: 2vmin;
+	border-bottom: 0.25vmin solid var(--divider-color);
+}
+
+.menu-title {
+	font-size: 5.5vmin;
+	font-weight: 700;
+	color: var(--text-primary);
+	letter-spacing: -0.05vmin;
+}
+
+.list-container {
+	flex: 1;
+	padding-right: 2vmin;
+	overflow-y: auto;
+}
+
+.list-container::-webkit-scrollbar {
+	width: 1.6vmin;
+}
+
+.list-container::-webkit-scrollbar-track {
+	background: var(--sb-track);
+	border-radius: 0.8vmin;
+}
+
+.list-container::-webkit-scrollbar-thumb {
+	background: var(--sb-thumb);
+	border: 0.3vmin solid var(--sb-track);
+	border-radius: 0.8vmin;
+}
+
+.video-item {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 3vmin 1vmin;
+	border-bottom: 0.2vmin solid var(--divider-color);
+}
+
+.video-item:last-child {
+	border-bottom: none;
+}
+
+.video-name {
+	padding-right: 4vmin;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	font-size: 2.8vmin;
+	font-weight: 500;
+	color: var(--text-muted);
+	white-space: nowrap;
+}
+
+.vrchat-btn {
+	padding: 1.5vmin 4vmin;
+	font-size: 2.4vmin;
+	font-weight: 700;
+	color: var(--btn-text);
+	white-space: nowrap;
+	cursor: pointer;
+	outline: none;
+	background-color: var(--btn-bg);
+	border: 0.25vmin solid var(--btn-border);
+	border-radius: 1vmin;
+	transition:
+		background-color 0.15s ease,
+		border-color 0.15s ease;
+}
+
+.vrchat-btn:hover {
+	background-color: var(--btn-bg-hover);
+	border-color: var(--btn-border-hover);
+}
+
+.vrchat-btn:active {
+	transform: scale(0.95);
+}
+
+.status-message {
+	padding: 6vmin 1vmin;
+	font-size: 2.6vmin;
+	color: var(--text-muted);
+	list-style: none;
+}
